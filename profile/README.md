@@ -1,49 +1,38 @@
-<div align="center">
-  <img src="https://raw.githubusercontent.com/open-audio-lab/.github/main/profile/assets/oal-logo.png" alt="Open Audio Lab (OAL) logo" width="220">
+<p align="center"><img src="https://raw.githubusercontent.com/open-audio-lab/.github/main/profile/assets/oal-logo.png" alt="Open Audio Lab (OAL) logo" width="180"></p>
 
-  <h1>Open Audio Lab (OAL)</h1>
+# OAL — Open Audio Lab
 
-  <p><strong>Explore. Analyse. Synthesize.</strong></p>
+*Explore. Analyse. Synthesize.*
 
-  <p>Open-source audio technology and digital signal processing.</p>
-</div>
+An independent open-source initiative developing modular, reusable software for audio technology, digital signal processing and reproducible experimentation.
 
-## About
+## Our approach
 
-Open Audio Lab (OAL) is an open-source initiative dedicated to audio technology, digital signal processing and reproducible experimentation.
-
-We aim to bring developers, researchers and audio enthusiasts together to explore, understand and transform audio signals through open, modular and interoperable software.
-
-## Mission
-
-Our mission is to make audio technology and digital signal processing accessible, transparent and verifiable, while encouraging collaboration, experimentation and the reuse of knowledge and software.
+- Modular, extensible architecture with clear boundaries.
+- Reusable components with documented interfaces and interoperability.
+- Transparent, measurable quality and independent validation.
+- Reproducible experiments, builds and automated tests.
+- Local processing and responsible handling of data.
+- Open development and permissive licensing.
 
 ## Projects
 
-| Project      | Description                                                                  | Status      |
-| ------------ | ---------------------------------------------------------------------------- | ----------- |
-| DSP Analyser | Modular toolkit for audio analysis, synthesis and inverse signal processing. | In planning |
+| Project      | Focus                                                           |
+| ------------ | --------------------------------------------------------------- |
+| DSP Analyser | Modular audio analysis, synthesis and inverse signal processing |
 
-Each project maintains its own specification, architecture, development roadmap and documentation.
+Each project maintains its own technical documentation, requirements, architecture and development plans.
 
-## Engineering Principles
+## Project status
 
-- Open, modular and reusable software
-- Documented interfaces and interoperability
-- Reproducible experiments, builds and tests
-- Measurable quality and transparent validation
-- Local processing and responsible handling of data
-- Clear documentation and maintainable code
+The DSP Analyser is in the planning and specification phase. Its first release is pending.
 
-## Get Involved
+Interfaces and architecture may change. Additional projects will be listed here as they are established.
 
-We welcome constructive feedback, technical discussions and contributions from anyone interested in audio technology and digital signal processing.
+## Contributing
 
-Follow the organisation to stay informed about new projects. Project-specific contribution guidelines and licensing information will be published in the respective repositories.
+Contributions, design feedback and integration proposals are welcome. Consult the individual repository documentation and contribution guidelines before starting work.
 
----
+## License
 
-<div align="center">
-  <strong>Open Audio Lab</strong><br>
-  <a href="https://github.com/open-audio-lab">github.com/open-audio-lab</a>
-</div>
+OAL projects are intended to be released under the MIT License. See each repository's LICENSE file for the applicable terms.
