@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/open-audio-lab/.github/main/profile/assets/oal-logo.png" alt="Open Audio Lab (OAL) logo" width="180"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/open-audio-lab/.github/main/profile/assets/open-audio-lab-logo.png" alt="Open Audio Lab (OAL) logo" width="180"></p>
 
 # OAL — Open Audio Lab
 
